@@ -1,0 +1,6 @@
+{
+  "name": "CleanSweep: Community Clean-Up Planner",
+  "description": "Plan, coordinate, and track local neighborhood clean-up drives with AI-generated checklists, safety gear, route timelines, team roles, and waste impact analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
